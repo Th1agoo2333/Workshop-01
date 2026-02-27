@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/ClassWork01.Frontend/">
+    <Project Path="ClassWork01.Frontend/ClassWork01.Frontend.csproj" Id="3e70496a-085f-48b1-866b-370759c5a09e" />
+  </Folder>
+  <Folder Name="/﻿ClassWork01.Backend/">
+    <Project Path="ExerciseOPP01/ExerciseOPP01.csproj" Id="d7ed96e5-ed9e-4688-bd28-b772a1a76baa" />
+  </Folder>
+</Solution>
